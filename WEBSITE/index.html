@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AADHI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="assets/background.mp4" type="video/mp4">
+  </video>
+
+  <!-- MAIN PAGE CONTENT -->
+  <div class="page">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="assets/LOGO.png" alt="Logo">
+    </div>
+
+    <!-- Button -->
+    <div class="button-wrapper">
+      <a href="home.html" class="animated-button" id="exploreBtn">
+        <svg viewBox="0 0 24 24" class="arr-2" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
+        </svg>
+
+        <span class="text">Explore</span>
+        <span class="circle"></span>
+
+        <svg viewBox="0 0 24 24" class="arr-1" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">© 2025 Aadhi</div>
+  </div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+  <div class="loader">
+  <li class="ball"></li>
+  <li class="ball"></li>
+  <li class="ball"></li>
+  </div>
+</div>
+
+  <!-- LOADER SCRIPT -->
+  <script>
+    const exploreBtn = document.getElementById("exploreBtn");
+    const loadingScreen = document.getElementById("loading-screen");
+    const page = document.querySelector(".page");
+
+    exploreBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+
+      // Hide page content
+      page.style.display = "none";
+
+      // Show loader
+      loadingScreen.classList.add("active");
+
+      // Redirect after loader
+      setTimeout(() => {
+        window.location.href = exploreBtn.href;
+      }, 1800);
+    });
+  </script>
+
+</body>
+</html>
